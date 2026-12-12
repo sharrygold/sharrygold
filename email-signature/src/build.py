@@ -8,7 +8,7 @@ import sys, os
 BASE = sys.argv[1].rstrip('/') if len(sys.argv) > 1 else 'img'
 OUT = sys.argv[2] if len(sys.argv) > 2 else '.'
 
-PORTFOLIO = 'https://sharry.netlify.app'
+PORTFOLIO = 'https://sharry.info'
 LINKEDIN = 'https://linkedin.com/in/sharonakpunne'
 GITHUB = 'https://github.com/sharrygold'
 SHIPPING_LINK = GITHUB  # the profile README lists every product with its own link
