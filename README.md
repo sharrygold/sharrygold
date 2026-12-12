@@ -17,7 +17,7 @@ studio Bulan.
 - **Solace**: private therapy with verified psychologists and counsellors.
   [solace.ng](https://solace.ng)
 
-Case studies and writing on my [portfolio](https://sharry.netlify.app).
+Case studies and writing on my [portfolio](https://sharry.info).
 
 ### Find me
-[Portfolio](https://sharry.netlify.app) · [LinkedIn](https://www.linkedin.com/in/sharonakpunne) · [X](https://x.com/sharry_gold) · [Medium](https://sharrygold.medium.com)
+[Portfolio](https://sharry.info) · [LinkedIn](https://www.linkedin.com/in/sharonakpunne) · [X](https://x.com/sharry_gold) · [Medium](https://sharrygold.medium.com)
